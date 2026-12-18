@@ -3,6 +3,13 @@
 ## Overview
 This project analyses IRCTC ticket booking trends, revenue distribution, and popular travel routes using Power BI. The dashboard provides business insights into booking performance and helps understand patterns across different booking categories and channels.
 
+## Preview
+<img src="./media/dashboard.png" alt="Dashboard" width="400" />
+
+<a href="https://drive.google.com/drive/u/3/folders/1Y3Kqjg7pc558WN3eyClkA5NGwCtvgwUp">
+  Click to view project ↗
+</a>
+
 ## Business Problems
 - Analyse monthly ticket booking trends.
 - Identify the top-performing routes based on booking volume.

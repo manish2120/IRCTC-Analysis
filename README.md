@@ -6,7 +6,7 @@ This project analyses IRCTC ticket booking trends, revenue distribution, and pop
 ## Preview
 <img src="./media/dashboard.png" alt="Dashboard" width="400" />
 
-<a href="https://drive.google.com/drive/u/3/folders/1Y3Kqjg7pc558WN3eyClkA5NGwCtvgwUp">
+<a href="https://drive.google.com/file/d/1_LzjVm8vzd8fG-OU31BxMy07GL1LmKiI/view?usp=sharing">
   Click to view project ↗
 </a>
 
